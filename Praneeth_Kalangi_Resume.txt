@@ -1,0 +1,112 @@
+Praneeth Kalangi
+AI Software Engineer
+San Jose, CA
++1 408-210-9921
+kalangipraneeth@gmail.com
+LinkedIn: https://www.linkedin.com/in/praneeth-kalangi-a25931117/
+GitHub: https://github.com/praneeth77777
+
+SELECTED PROJECTS
+
+FRED Analyst
+Python, FastAPI, Streamlit, LangGraph, Ollama, Plotly, FRED
+I built FRED Analyst so people can ask questions about GDP and core inflation in plain English. A language model interprets the question, with rules as a fallback. Python does the calculation, and the app tells you whether it used live, cached or sample data.
+https://github.com/praneeth77777/FRED_GDP_CoreCPI_Conversational_AI
+
+StudyFlow AI
+Hybrid ranking, Collaborative filtering, SVD
+I designed the architecture for our CMPE 256 study planner. A student can see why a particular resource came up next. The ranking starts with the topic, quiz progress and feedback. Once there’s enough study history, it also draws on what helped other students.
+https://github.com/Elitesquad-Engineering/Recommender-System-Project-StudyFlow-AI
+
+AI Consulting Platform
+Python, LangGraph, Ollama, Chroma, SQLite FTS5, FastAPI, Streamlit
+On our four-person team, I worked on how questions reach the right specialist, how agents find evidence and how they turn it into a recommendation. We combined keyword and vector search for questions about financial filings, technology, healthcare and corporate responsibility.
+https://github.com/praneeth77777/Agentic-AI-Management-Consulting-Platform
+
+CartSense
+Python, FastAPI, association rules, market basket analysis
+I designed the architecture for CartSense, our team’s shopping assistant. We used 1,000 transactions to find products people tend to buy together. If the basket gives us too little evidence, the app makes no suggestion. We kept separate data for validation and testing.
+https://github.com/praneeth77777/Agentic-AI-Management-Consulting-Platform/tree/main/Part%202-%20CartSense_Market%20Basket%20Recommender
+
+PedalPulse
+Python, Random Forest, Streamlit, CRISP-DM
+I wanted to know how well a model could predict bike rentals an hour at a time. I left out two counts that add up to the answer and tested on five successive time periods. On the final period, the random forest scored 0.3739 RMSLE, compared with 0.5255 for a seasonal forecast.
+https://github.com/praneeth77777/data-science-assignment/tree/main/assignment-1-pedalpulse
+
+Agentic exploratory data analysis
+Python, EDAToolsAgent, Qwen3-1.7B, llama.cpp, Sweetviz
+I ran a local AI agent on New York Airbnb listings and Delhi weather records. It inspected the columns, counted missing values and wrote a report for each dataset. I saved its tool calls and checked its figures against statistics I calculated separately.
+https://github.com/praneeth77777/NYC-Airbnb-Pricing-and-Delhi-Climate-Forecasting/blob/main/notebooks/03_agentic_eda.ipynb
+
+StudyFlow AI · Data Mining
+K-means, Feature engineering, Association rules
+I designed the architecture for our CMPE 255 learning workspace. Alongside quizzes and study tracking, we built a lab where students can change the number of clusters or adjust a rule threshold and see what happens to the results.
+https://github.com/Elitesquad-Engineering/Data-Mining-Project--StudyFlow-AI
+
+InclusiveCI
+Java 21, Spring Boot, Spring Modulith, React, TypeScript, PostgreSQL, Flyway, OpenAPI 3.1, Keycloak, OIDC, RBAC, HMAC, GitHub Actions, GitHub Checks API, Playwright, axe-core, Docker
+I built the comparison logic for our team’s accessibility checker and worked on its scanner and Spring Boot backend. It compares two versions of a page so a reviewer can tell which issues a pull request introduced, which it fixed and which still need a closer look.
+https://github.com/Elitesquad-Engineering/InclusiveCI
+
+IoT-Based Water Quality Detection | SRM capstone
+Arduino, ESP8266, Wi-Fi, PHP, MySQL, JavaScript, HTML, CSS
+I led the architecture for our SRM capstone. We connected pH, temperature, humidity and microbial fuel cell sensors to an Arduino. I used an ESP8266 to send readings over Wi-Fi to a PHP and MySQL backend, then built a web dashboard to show the readings as they came in.
+
+PROFESSIONAL EXPERIENCE
+
+Optum Global Solutions (India) Pvt. Ltd. | Bangalore, India
+Software Development Engineer 2 | April 2024 - August 2026
+Software Development Engineer 1 | May 2022 - April 2024
+- I built a pull request review workflow with GitHub Actions, Copilot and Claude that flagged missing tests and suggested fixes. Our team spent 40% less time on reviews and caught 20% more bugs before merging.
+- I led the technical work on a patient risk prediction prototype. After reviewing the first results with healthcare experts, I redesigned the model’s inputs. Our team placed fifth in Optum’s OI Tech & Data Hackathon.
+- I built a service that combined user settings from several sources for more than 1,000 provider dashboards. Fetching settings in batches from Redis and combining them in Java cut response time by about 40%.
+- I helped move the configuration service to WebFlux, R2DBC and reactive Redis so requests could keep moving while the service waited for data. Our Spring Boot services reached at least 90% unit test coverage, and code complexity fell by 25%.
+- I connected services through Kafka and used Resilience4j for retries and circuit breakers.
+- I led the upgrade from Angular 9 to 18. We reorganized components, loaded screens on demand and saved user settings in IndexedDB.
+- I used NgRx and Signals to keep screens in sync and added lint and test checks with Husky. We reached 80% SonarQube compliance.
+- I walked engineering leads and directors through the redesigned frontend and the services behind it.
+- I moved services to Docker and Azure Kubernetes Service with zero downtime during rollouts. I also set up Azure Container Registry, storage and managed MySQL.
+- I automated deployments in Azure DevOps, moved release workflows from Jenkins to GitHub Actions and used feature flags and release checks to control rollouts.
+- During production incidents, I led the investigation using Grafana and application logs.
+- I integrated Dependabot and used SonarQube and OWASP Top 10 guidance to address findings from security assessments.
+- I resolved over 100 critical technical debt issues, including problems with interface design and object creation.
+- I took features for provider submissions, printing and quality management from requirements through release.
+- I mentored engineers and contractors in daily code reviews, focusing on reactive Java, testing and architecture.
+
+TECHNICAL SKILLS
+
+AI applications: LangGraph, Ollama, RAG, Vector search, Chroma, pgvector, FastAPI
+Machine learning: scikit-learn, PyTorch, XGBoost, Collaborative filtering, pandas, NumPy
+Languages: Python, Java, TypeScript, JavaScript, SQL, C++, Dart
+Data & backend: PostgreSQL, MySQL, SQLite, Redis, Firebase, Spring Boot, WebFlux, R2DBC, Kafka, REST, Spring Modulith
+Cloud & DevOps: Azure, AKS, Docker, Kubernetes, AWS, GitHub Actions, Ansible
+Web & mobile: Streamlit, React, Angular, NgRx, Next.js, Flutter, HTML, CSS
+
+EDUCATION
+
+MS in Software Engineering, Data Science
+San José State University | Aug 2026 - May 2028 | Expected
+
+B.Tech. in Computer Science and Engineering
+SRM Institute of Science and Technology | May 2018 - May 2022 | CGPA 9.12/10
+Software engineering: Data Structures and Algorithms, Design and Analysis of Algorithms, Object Oriented Design and Programming, Software Engineering and Project Management
+Systems: Operating Systems, Computer Organization and Architecture, High Performance Computing
+AI and data: Artificial Intelligence, Data Mining and Analytics, Database Management Systems
+Networking and security: Computer Networks, Network Security, Computer Networks and Internet Protocol
+
+CERTIFICATIONS AND TRAINING
+
+Azure Fundamentals (AZ-900) | Microsoft | Jun 2024
+SQL - Basics (Standard) | SkillRack | Aug 29, 2021
+Fundamentals of Red Hat Enterprise Linux | Red Hat course on Coursera | May 17, 2021
+Computer Networks and Internet Protocol | NPTEL Elite | Apr 2021
+Automation with Ansible - DevOps | LinuxWorld | 32 hours | Jul 24 - Sep 4, 2020
+Workshop on Google Cloud Platform (GCP) | LinuxWorld | Aug 22-23, 2020
+
+AWARDS
+
+Diamond Recognition Award | 2025 | Optum
+Performance Excellence Award | 2024 | Optum
+5th place and Diamond Recognition for Innovation | OI Tech & Data Hackathon | 2024 | Optum
+Code Quality Champion | 2024 | Optum
+Architectural Innovation | 2024 | Optum
